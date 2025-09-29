@@ -188,7 +188,7 @@ export default function UserProfile() {
       <Navbar onLoginClick={() => openAuthModal('login')} onRegisterClick={() => openAuthModal('register')} />
 
       <Container maxWidth="md" sx={{ py: 6 }}>
-        <Paper elevation={0} sx={{ p: 4, borderRadius: 3, border: '1px solid', borderColor: 'divider' }}>
+        <Paper elevation={0} sx={{ p: 4, borderRadius: 3, border: '1px solid', borderColor: 'divider',backgroundColor: 'background.default' }}>
           {/* Header */}
           <Box sx={{ display: 'flex', alignItems: 'center', mb: 4 }}>
             <Avatar sx={{ width: 80, height: 80, mr: 3, bgcolor: 'primary.main' }}>
@@ -306,7 +306,7 @@ export default function UserProfile() {
                   startIcon={<CancelIcon />}
                   onClick={() => {
                     setEditMode(false);
-                    setEditData({ name: user.name, email: user.email });
+                    setEditData({ name: user.name, email: user.email, phone: user.phone || '' });
                   }}
                   fullWidth
                 >

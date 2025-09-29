@@ -16,3 +16,4 @@
 {"timestamp":"2025-09-29 09:24:02.000","level":"INFO","userId":"68d507dabb4db6f059c0e867","action":"LOGIN","message":"User logged in: admin@gmail.com","email":"admin@gmail.com","ip":"::1"}
 {"timestamp":"2025-09-29 09:41:34.000","level":"INFO","userId":"68da1eb06620cfffa512676f","action":"LOGOUT","message":"User logged out: user@gmail.com","email":"user@gmail.com"}
 {"timestamp":"2025-09-29 09:41:52.000","level":"INFO","userId":"68d507dabb4db6f059c0e867","action":"LOGIN","message":"User logged in: admin@gmail.com","email":"admin@gmail.com","ip":"::1"}
+{"timestamp":"2025-09-29 10:12:28.000","level":"INFO","userId":"68d507dabb4db6f059c0e867","action":"LOGIN","message":"User logged in: admin@gmail.com","email":"admin@gmail.com","ip":"::1"}

@@ -56,7 +56,7 @@ const sampleProducts = [
     descriptions: "Artistically designed smart lock that combines security with aesthetic appeal for modern homes.",
     version: "v1.8",
     features: ["Designer Finish", "Touch Interface", "Silent Operation", "Energy Efficient", "Warranty Included"],
-    price: 279.99 shekels,
+    price: 279.99,
     image: "/src/images/Untitled-design-48-1.png"
   }
 ];
